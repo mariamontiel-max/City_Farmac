@@ -1,133 +1,58 @@
-# City Farmac
+<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
-Sitio web de ejemplo para una farmacia, desarrollado con PHP, HTML, CSS y Bootstrap.
+<p align="center">
+<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+</p>
 
-## Tecnologías utilizadas
+## About Laravel
 
-- PHP 8+
-- HTML5
-- CSS3
-- Bootstrap 5
-- Font Awesome
+Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
 
-## Instalación
+- [Simple, fast routing engine](https://laravel.com/docs/routing).
+- [Powerful dependency injection container](https://laravel.com/docs/container).
+- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
+- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
+- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
+- [Robust background job processing](https://laravel.com/docs/queues).
+- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
 
-1. Clonar o descargar el proyecto.
-2. Copiar la carpeta dentro de `htdocs` si se utiliza XAMPP.
-3. Iniciar Apache.
-4. Revisar la ruta base en:
+Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
-```php
-config/ruta.php
+## Learning Laravel
+
+Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+
+In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+
+You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+
+## Agentic Development
+
+Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+
+```bash
+composer require laravel/boost --dev
+
+php artisan boost:install
 ```
 
-La configuración actual es:
+Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
 
-```php
-define("BASE_URL", "/Maria_Montiel_ACN2AV_P1/City_Farmac/");
-```
+## Contributing
 
-5. Abrir en el navegador:
+Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
 
-```text
-http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/
-```
+## Code of Conduct
 
-Si la carpeta del proyecto cambia de nombre o ubicación, actualizar `BASE_URL`.
+In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
 
-## Estructura del proyecto
+## Security Vulnerabilities
 
-```text
-City_Farmac/
-│
-├── admin/
-│   ├── categorias_admin.php
-│   ├── comentarios_admin.php
-│   ├── login.php
-│   ├── marcas_admin.php
-│   ├── panel_admin.php
-│   ├── perfiles_admin.php
-│   ├── productos_admin.php
-│   ├── registro.php
-│   └── usuarios_admin.php
-│
-├── assets/
-│   ├── css/
-│   │   └── style.css
-│   └── img/
-│       ├── agua-micelar.jpg
-│       ├── crema-corporal.jpg
-│       ├── desodorante-antitranspirante.jpg
-│       ├── EDP.jpg
-│       ├── protector-solar.jpg
-│       └── shampoo-anticaida.php
-│
-├── config/
-│   └── ruta.php
-│
-├── includes/
-│   ├── footer_admin.php
-│   ├── footer_publico.php
-│   ├── header_admin.php
-│   ├── header_publico.php
-│   ├── mensaje_error.php
-│   └── mensaje_exito.php
-│
-├── 404.php
-├── contacto.php
-├── index.php
-├── listado_productos.php
-└── producto.php
-```
+If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
 
-## Vistas públicas
+## License
 
-- `/index.php` — Inicio - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/index.php
-
-- `/listado_productos.php` — Listado de productos - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/listado_productos.php
-
-- `/listado_sin_productos.php` — Listado sin productos - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/listado_sin_productos.php
-
-- `/producto.php` — Detalle de producto - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/producto.php
-
-- `/contacto.php` — Contacto - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/contacto.php
-
-- `/404.php` — Página de error 404 - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/404.php
-
-## Panel de administración
-
-- `/admin/login.php` — Inicio de sesión - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/admin/login.php
-
-- `/admin/registro.php` — Registro - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/admin/registro.php
-
-- `/admin/panel_admin.php` — Panel principal - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/admin/panel_admin.php
-
-- `/admin/productos_admin.php` — Administración de productos - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/admin/productos_admin.php
-
-- `/admin/categorias_admin.php` — Administración de categorías - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/admin/categorias_admin.ph
-
-- `/admin/marcas_admin.php` — Administración de marcas - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/admin/marcas_admin.php
-
-- `/admin/comentarios_admin.php` — Administración de comentarios - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/admin/comentarios_admin.php
-
-- `/admin/usuarios_admin.php` — Administración de usuarios - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/admin/usuarios_admin.php
-
-- `/admin/perfiles_admin.php` — Administración de perfiles - Link: http://localhost/Maria_Montiel_ACN2AV_P1/City_Farmac/admin/perfiles_admin.php
-
-## Características
-
-- Diseño responsive con Bootstrap
-- Navegación pública y administrativa
-- Componentes reutilizables para header y footer
-- Formularios con validación HTML5
-- Vistas de productos, categorías, marcas, usuarios, perfiles y comentarios
-- Página 404 personalizada
-- Mensajes reutilizables de éxito y error
-
-## Estado del proyecto
-
-Actualmente el proyecto utiliza datos de ejemplo y no está conectado a una base de datos.
-
-## Autor
-
-Proyecto desarrollado para City Farmac.
+The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
