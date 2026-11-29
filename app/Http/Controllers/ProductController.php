@@ -28,4 +28,9 @@ class ProductController extends Controller
             'marcas' => BrandData::all(),
         ]);
     }
+
+    public function show()
+    {
+        return view('products.show');
+    }
 }

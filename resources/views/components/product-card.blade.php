@@ -31,7 +31,7 @@
 
             <a
                 class="btn btn-outline-success w-100"
-                href="{{ url('producto') }}">
+                href="{{ route('products.show') }}">
                 Ver detalle
             </a>
 

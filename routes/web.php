@@ -12,3 +12,6 @@ Route::get('/productos', [ProductController::class, 'index'])
 
 Route::get('/productos/sin-resultados', [ProductController::class, 'empty'])
     ->name('products.empty');
+
+Route::get('/producto', [ProductController::class, 'show'])
+    ->name('products.show');
