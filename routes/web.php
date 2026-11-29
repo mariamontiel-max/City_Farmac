@@ -2,6 +2,13 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\ProductController;
 
 Route::get('/', [HomeController::class, 'home'])
     ->name('home');
+
+Route::get('/productos', [ProductController::class, 'index'])
+    ->name('products.index');
+
+Route::get('/productos/sin-resultados', [ProductController::class, 'empty'])
+    ->name('products.empty');

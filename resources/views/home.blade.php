@@ -8,7 +8,7 @@
 
             <p class="lead">Tu farmacia de confianza.</p>
 
-            <a class="btn btn-success" href="{{ url('productos') }}">
+            <a class="btn btn-success" href="{{ route('products.index') }}">
                 Ver productos
             </a>
         </div>

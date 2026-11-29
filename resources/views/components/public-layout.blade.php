@@ -29,7 +29,7 @@
                             <a class="nav-link active" href="{{ route('home') }}">Inicio</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link active" href="{{ url('productos') }}">Productos</a>
+                            <a class="nav-link active" href="{{ route('products.index') }}">Productos</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link active" href="{{ url('contacto') }}">Contacto</a>
