@@ -38,7 +38,7 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link active" href="{{ url('admin/productos') }}">Productos</a>
+                            <a class="nav-link active" href="{{ route('admin.products.index') }}">Productos</a>
                         </li>
 
                         <li class="nav-item">
