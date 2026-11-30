@@ -46,7 +46,7 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link active" href="{{ url('admin/marcas') }}">Marcas</a>
+                            <a class="nav-link active" href="{{ route('admin.brands.index') }}">Marcas</a>
                         </li>
 
                         <li class="nav-item">

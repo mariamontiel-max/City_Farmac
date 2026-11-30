@@ -6,6 +6,7 @@ use App\Http\Controllers\ProductController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\CategoryController;
+use App\Http\Controllers\Admin\BrandController;
 
 Route::get('/', [HomeController::class, 'home'])
     ->name('home');
@@ -27,3 +28,6 @@ Route::get('/admin', [DashboardController::class, 'index'])
 
 Route::get('/admin/categorias', [CategoryController::class, 'index'])
     ->name('admin.categories.index');
+
+Route::get('/admin.marcas', [BrandController::class, 'index'])
+    ->name('admin.brands.index');
