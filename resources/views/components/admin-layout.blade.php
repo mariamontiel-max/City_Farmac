@@ -58,7 +58,7 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link active" href="{{ url('admin/perfiles') }}">Perfiles</a>
+                            <a class="nav-link active" href="{{ route('admin.profiles.index') }}">Perfiles</a>
                         </li>
 
                         <li class="nav-item">

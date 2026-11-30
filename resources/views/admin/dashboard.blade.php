@@ -11,7 +11,7 @@
             <div class="col-12 col-md-6 col-lg-4"><a class="card card-link p-4" href="{{ route('admin.brands.index') }}">Marcas</a></div>
             <div class="col-12 col-md-6 col-lg-4"><a class="card card-link p-4" href="{{ route('admin.comments.index') }}">Comentarios</a></div>
             <div class="col-12 col-md-6 col-lg-4"><a class="card card-link p-4" href="{{ route('admin.users.index') }}">Usuarios</a></div>
-            <div class="col-12 col-md-6 col-lg-4"><a class="card card-link p-4" href="{{ url('admin/perfiles') }}">Perfiles</a></div>
+            <div class="col-12 col-md-6 col-lg-4"><a class="card card-link p-4" href="{{ route('admin.profiles.index') }}">Perfiles</a></div>
         </div>
     </div>
 

@@ -10,6 +10,7 @@ use App\Http\Controllers\Admin\BrandController;
 use App\Http\Controllers\Admin\ProductController as AdminProductController;
 use App\Http\Controllers\Admin\CommentController;
 use App\Http\Controllers\Admin\UserController;
+use App\Http\Controllers\Admin\ProfileController;
 
 Route::get('/', [HomeController::class, 'home'])
     ->name('home');
@@ -43,3 +44,6 @@ Route::get('/admin/comentarios', [CommentController::class, 'index'])
 
 Route::get('/admin/usuarios', [UserController::class, 'index'])
     ->name('admin.users.index');
+
+Route::get('/admin/perfiles', [ProfileController::class, 'index'])
+    ->name('admin.profiles.index');
