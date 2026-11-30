@@ -54,7 +54,7 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link active" href="{{ url('admin/usuarios') }}">Usuarios</a>
+                            <a class="nav-link active" href="{{ route('admin.users.index') }}">Usuarios</a>
                         </li>
 
                         <li class="nav-item">

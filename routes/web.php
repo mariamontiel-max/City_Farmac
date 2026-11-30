@@ -9,6 +9,7 @@ use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\Admin\BrandController;
 use App\Http\Controllers\Admin\ProductController as AdminProductController;
 use App\Http\Controllers\Admin\CommentController;
+use App\Http\Controllers\Admin\UserController;
 
 Route::get('/', [HomeController::class, 'home'])
     ->name('home');
@@ -39,3 +40,6 @@ Route::get('/admin/productos', [AdminProductController::class, 'index'])
 
 Route::get('/admin/comentarios', [CommentController::class, 'index'])
     ->name('admin.comments.index');
+
+Route::get('/admin/usuarios', [UserController::class, 'index'])
+    ->name('admin.users.index');
