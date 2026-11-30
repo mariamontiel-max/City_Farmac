@@ -5,6 +5,7 @@ use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\CategoryController;
 
 Route::get('/', [HomeController::class, 'home'])
     ->name('home');
@@ -23,3 +24,6 @@ Route::get('/contacto', [ContactController::class, 'index'])
 
 Route::get('/admin', [DashboardController::class, 'index'])
     ->name('admin.dashboard');
+
+Route::get('/admin/categorias', [CategoryController::class, 'index'])
+    ->name('admin.categories.index');
