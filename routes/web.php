@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\ContactController;
+use App\Http\Controllers\Admin\DashboardController;
 
 Route::get('/', [HomeController::class, 'home'])
     ->name('home');
@@ -19,3 +20,6 @@ Route::get('/producto', [ProductController::class, 'show'])
 
 Route::get('/contacto', [ContactController::class, 'index'])
     ->name('contact.index');
+
+Route::get('/admin', [DashboardController::class, 'index'])
+    ->name('admin.dashboard');
