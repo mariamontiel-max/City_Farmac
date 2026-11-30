@@ -1,0 +1,5 @@
+@props(['mensaje'])
+
+<div class="alert alert-danger" role="alert">
+    {{ $mensaje }}
+</div>

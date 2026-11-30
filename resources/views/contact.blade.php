@@ -6,6 +6,14 @@
         <h1>Contacto</h1>
         <p>Para contactarnos completá este formulario. Nos pondremos en contacto lo antes posible:</p>
 
+        @if (request()->query('aviso') === 'exito')
+        <x-success-message mensaje="El mensaje se envió correctamente." />
+        @endif
+
+        @if (request()->query('aviso') === 'error')
+        <x-error-message mensaje="No se pudo enviar el mensaje." />
+        @endif
+
         <form action="#" method="post" class="row g-3">
             <div class="col-12 col-md-6">
                 <label for="nombre" class="form-label">Nombre y apellido</label>
