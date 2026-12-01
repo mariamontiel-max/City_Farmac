@@ -11,6 +11,7 @@ use App\Http\Controllers\Admin\ProductController as AdminProductController;
 use App\Http\Controllers\Admin\CommentController;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\Admin\ProfileController;
+use App\Http\Controllers\Admin\AuthController;
 
 Route::get('/', [HomeController::class, 'home'])
     ->name('home');
@@ -47,3 +48,9 @@ Route::get('/admin/usuarios', [UserController::class, 'index'])
 
 Route::get('/admin/perfiles', [ProfileController::class, 'index'])
     ->name('admin.profiles.index');
+
+Route::get('/admin/login', [AuthController::class, 'login'])
+    ->name('admin.login');
+
+Route::get('/admin/registro', [AuthController::class, 'register'])
+    ->name('admin.register');
