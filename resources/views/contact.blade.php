@@ -2,7 +2,7 @@
 
     <x-slot:title>Contacto</x-slot:title>
 
-    <main class="container py-5">
+    <div class="container py-5">
         <h1>Contacto</h1>
         <p>Para contactarnos completá este formulario. Nos pondremos en contacto lo antes posible:</p>
 
@@ -15,6 +15,8 @@
         @endif
 
         <form action="#" method="post" class="row g-3">
+            @csrf
+
             <div class="col-12 col-md-6">
                 <label for="nombre" class="form-label">Nombre y apellido</label>
                 <input id="nombre" name="nombre" type="text" class="form-control" required>

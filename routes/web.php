@@ -34,7 +34,7 @@ Route::get('/admin', [DashboardController::class, 'index'])
 Route::get('/admin/categorias', [CategoryController::class, 'index'])
     ->name('admin.categories.index');
 
-Route::get('/admin.marcas', [BrandController::class, 'index'])
+Route::get('/admin/marcas', [BrandController::class, 'index'])
     ->name('admin.brands.index');
 
 Route::get('/admin/productos', [AdminProductController::class, 'index'])

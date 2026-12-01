@@ -136,7 +136,7 @@
                                 </form>
 
                                 <a
-                                    href="{{ url('admin/comentarios') }}"
+                                    href="{{ route('admin.comments.index') }}"
                                     class="btn btn-sm btn-info">
                                     Ver comentarios
                                 </a>
@@ -206,7 +206,7 @@
                                 </form>
 
                                 <a
-                                    href="{{ url('admin/comentarios') }}"
+                                    href="{{ route('admin.comments.index') }}"
                                     class="btn btn-sm btn-info">
                                     Ver comentarios
                                 </a>
@@ -276,7 +276,7 @@
                                 </form>
 
                                 <a
-                                    href="{{ url('admin/comentarios') }}"
+                                    href="{{ route('admin.comments.index') }}"
                                     class="btn btn-sm btn-info">
                                     Ver comentarios
                                 </a>
